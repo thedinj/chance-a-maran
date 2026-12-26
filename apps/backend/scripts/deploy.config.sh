@@ -14,6 +14,8 @@ DB_INIT_SCRIPT="db:seed"       # pnpm script that initialises/seeds the database
 
 HAS_MOBILE_APP=true            # Builds apps/mobile/ SPA and serves it via Caddy
 
+BACKEND_STAGED_BUILD=true      # Build into .next-build, swap in only when complete (see next.config)
+
 WARMUP_PATHS=("/api/health" "/api/config")  # Paths to hit after startup to prime Next.js route compilation
 MOBILE_BUILD_DIR="apps/mobile/dist"   # Relative to PROJECT_ROOT; Vite output directory
 
